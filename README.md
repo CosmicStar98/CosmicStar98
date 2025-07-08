@@ -5,7 +5,7 @@
 <hr>
 
 ## `I make stuff! 🇨🇦`
-### I'm a Canadian-born technology, & programming enthusiest!
+### I'm a Canadian-born technology, & programming enthusiast!
 #### (also a certified shitposter on the corners of the internet)
 
 ### I love to advocate for digital preservation and internet freedom.
