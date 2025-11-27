@@ -12,10 +12,9 @@
 
 #### Currently I'm learning
 - JavaScript
-- TypeScript
+- PHP
 - Python
 - Lua
-- C#
 
 <hr>
 
