@@ -10,11 +10,11 @@
 
 ### I love to advocate for digital preservation and internet freedom.
 
-#### Currently I'm learning
-- JavaScript
+#### Currently I'm learning the following programming languages:
+- Javascript
 - PHP
 - Python
-- Lua
+- Lua/GLua
 
 <hr>
 
